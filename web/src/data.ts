@@ -10,7 +10,7 @@ export const NODE_ACCENT = '#8cc84b';
 
 export const GLTF: Lib = {
   id:"gltf", name:"glTF", icon:'<i class="fa-solid fa-cube"></i>', accent:"#e8613c",
-  pkg:"github.com/malcolmston/gltf", node:"KhronosGroup/glTF",
+  pkg:"goported.com/gltf", node:"KhronosGroup/glTF",
   repo:"https://github.com/malcolmston/gltf", docs:"https://malcolmston.github.io/gltf/",
   tagline:"Read, write, validate, and decode glTF 2.0 / GLB 3D assets in Go.",
   blurb:"A dependency-free, standard-library-only Go toolkit for reading, writing, and inspecting glTF 2.0 "+
@@ -42,7 +42,7 @@ new GLTFLoader().load("model.glb", (gltf) => {
   console.log(positions.count, "vertices");
 });`,
   go_code:
-`import "github.com/malcolmston/gltf"
+`import "goported.com/gltf"
 
 // OpenGLB resolves the BIN chunk and external buffers automatically.
 doc, _ := gltf.OpenGLB("model.glb")

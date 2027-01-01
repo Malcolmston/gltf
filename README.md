@@ -6,7 +6,7 @@ the JSON (`.gltf`) and binary (`.glb`) container formats using only the standard
 library.
 
 ```
-go get github.com/malcolmston/gltf
+go get goported.com/gltf
 ```
 
 - Stdlib only — no third-party dependencies, no cgo.
@@ -158,7 +158,7 @@ is preserved verbatim through the raw `Extensions` field and the
 Full API documentation is available via `go doc`:
 
 ```
-go doc github.com/malcolmston/gltf
+go doc goported.com/gltf
 ```
 
 ## License

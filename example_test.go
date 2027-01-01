@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"fmt"
 
-	"github.com/malcolmston/gltf"
+	"goported.com/gltf"
 )
 
 // Example builds a single-triangle mesh, writes it to an in-memory GLB

@@ -5,10 +5,10 @@ import type { DocIndex } from 'go-ui';
 
 // A minimal DocIndex the stubbed fetch returns for DocsApp's doc.json request.
 const DOC_INDEX: DocIndex = {
-  module: 'github.com/malcolmston/gltf',
+  module: 'goported.com/gltf',
   packages: [
     {
-      importPath: 'github.com/malcolmston/gltf',
+      importPath: 'goported.com/gltf',
       name: 'gltf',
       synopsis: 'Package gltf is a dependency-free toolkit for reading, writing, and inspecting glTF 2.0 assets.',
       doc: 'Package gltf is a dependency-free toolkit for reading, writing, and inspecting glTF 2.0 assets.',

@@ -9,7 +9,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/malcolmston/gltf"
+	"goported.com/gltf"
 )
 
 const eps = 1e-5

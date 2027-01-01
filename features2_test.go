@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/malcolmston/gltf"
+	"goported.com/gltf"
 )
 
 func TestMat4At(t *testing.T) {

@@ -33,7 +33,7 @@ func Triangle() (*Document, []byte) {
 	posMode := PrimitiveTriangles
 	target := TargetArrayBuffer
 	doc := &Document{
-		Asset: Asset{Version: Version, Generator: "github.com/malcolmston/gltf"},
+		Asset: Asset{Version: Version, Generator: "goported.com/gltf"},
 		Scene: intPtr(0),
 		Scenes: []Scene{
 			{Name: "triangle", Nodes: []Index{0}},
